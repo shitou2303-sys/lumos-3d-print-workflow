@@ -1,0 +1,4 @@
+interface:
+  display_name: "LUMOS 3D Print Engineering"
+  short_description: "Six-stage CAD, FDM assembly and production validation"
+  default_prompt: "Use $lumos-3d-print-workflow to develop or revise a printable product through concept, CAD, splitting, reassembly, slicing and engineering delivery."

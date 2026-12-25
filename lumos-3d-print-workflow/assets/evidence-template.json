@@ -1,0 +1,31 @@
+{
+  "project": "example",
+  "version": "v1",
+  "gates": {
+    "design": {
+      "status": "pending",
+      "evidence": [],
+      "limitations": ""
+    },
+    "mesh": {
+      "status": "pending",
+      "evidence": [],
+      "limitations": ""
+    },
+    "assembly": {
+      "status": "pending",
+      "evidence": [],
+      "limitations": ""
+    },
+    "slice": {
+      "status": "pending",
+      "evidence": [],
+      "limitations": ""
+    },
+    "physical": {
+      "status": "pending",
+      "evidence": [],
+      "limitations": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "project": "example",
+  "version": "v1",
+  "units": "mm",
+  "source_reference": {"path": "", "sha256": "", "dimensions_mm": [], "preserve": []},
+  "material": {"type": "", "nozzle_mm": null, "layer_mm": null},
+  "hardware": [],
+  "assumptions": [],
+  "parts": [{"id": "P01", "file": "", "color": "", "assembly_matrix": [[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]], "print_orientation": "", "unchanged": false}],
+  "interfaces": [{"a": "P01", "b": "P02", "type": "hidden-fit / visible-reveal", "target_clearance_mm": null, "target_reveal_mm": null, "insertion": "", "assessment": "pending"}],
+  "test_plan": [],
+  "changes": [],
+  "release_status": "engineering-review"
+}
