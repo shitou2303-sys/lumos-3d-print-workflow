@@ -1,0 +1,16 @@
+.gitignore
+__pycache__/
+*.pyc
+.venv/
+.env
+*.stl
+*.3mf
+*.blend
+*.gcode
+*.step
+*.obj
+*.mp4
+demo/
+private/
+jobs/
+output/
